@@ -1,2 +1,3 @@
 First run a "rake db:migrate" to set up and create all the tables that will be used for the site. Then run "rails runner parse.rb" . This command will take the "yacs.txt" file you have saved in your directory, parse the file, and then fill in the corresponding tables with the information the site needs for course additions and calendar events.
+
 After running these commands the database should be set up. To ensure this you can run the test.rb file which will display what information is present in the database.
